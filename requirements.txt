@@ -1,0 +1,6 @@
+earthengine-api
+geemap
+datetime
+ipywidgets
+ipyleaflet
+notebook
